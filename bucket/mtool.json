@@ -1,12 +1,12 @@
 {
-    "version": "20261123045400",
+    "version": "1796507055",
     "description": "Game translation and modification tool for players",
     "homepage": "https://mtool.app/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://trs.mtool.app/tosen.html"
     },
-    "url": "https://apk.mtool.app/releases/MTool_DCEFCB13.zip",
+    "url": "https://apk.mtool.app/releases/MTool_4CF0D4B0.zip",
     "hash": "f8c4d70db1c059ef6c85c1d861aa9fc670bcdeac458f11a5b8637e61a3849189",
     "extract_dir": "MTool",
     "pre_install": [
@@ -31,17 +31,7 @@
     ],
     "checkver": {
         "url": "https://trs.mtool.app/release.php?lang=en",
-        "script": [
-            "$m = [regex]::Match($page, 'Latest version:\\s*(?<id>[A-Fa-f0-9]+)\\s+(?<timestamp>\\d+)')",
-            "if (-not $m.Success) { throw 'Could not find MTool latest version ID and Unix timestamp on the release page.' }",
-            "$id = $m.Groups['id'].Value",
-            "$timestampSeconds = [long]$m.Groups['timestamp'].Value",
-            "$utc = [DateTimeOffset]::FromUnixTimeSeconds($timestampSeconds).UtcDateTime",
-            "$zone = [TimeZoneInfo]::FindSystemTimeZoneById('Pacific Standard Time')",
-            "$version = [TimeZoneInfo]::ConvertTimeFromUtc($utc, $zone).ToString('yyyyMMddHHmmss', [Globalization.CultureInfo]::InvariantCulture)",
-            "Write-Output \"$version $id\""
-        ],
-        "regex": "(?<version>\\d{14}) (?<id>[A-Fa-f0-9]+)"
+        "regex": "Latest version:\\s*(?<id>[A-Fa-f0-9]+)\\s+(?<version>\\d+)"
     },
     "autoupdate": {
         "url": "https://apk.mtool.app/releases/MTool_$matchId.zip"
