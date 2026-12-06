@@ -32,12 +32,14 @@
     "checkver": {
         "url": "https://trs.mtool.app/release.php?lang=en",
         "script": [
-            "$page -match 'Latest version:\\s*(?<id>[A-Fa-f0-9]+)\\s+(?<timestamp>\\d+)'",
-            "$id = $matches.id",
+            "$m = [regex]::Match($page, 'Latest version:\\s*(?<id>[A-Fa-f0-9]+)\\s+(?<timestamp>\\d+)')",
+            "if (-not $m.Success) { throw 'Could not find MTool latest version ID and Unix timestamp on the release page.' }",
+            "$id = $m.Groups['id'].Value",
+            "$timestampSeconds = [long]$m.Groups['timestamp'].Value",
+            "$utc = [DateTimeOffset]::FromUnixTimeSeconds($timestampSeconds).UtcDateTime",
             "$zone = [TimeZoneInfo]::FindSystemTimeZoneById('Pacific Standard Time')",
-            "$date = [DateTimeOffset]::FromUnixTimeSeconds([long]$matches.timestamp).UtcDateTime",
-            "$timestamp = [TimeZoneInfo]::ConvertTimeFromUtc($date, $zone).ToString('yyyyMMddHHmmss', [Globalization.CultureInfo]::InvariantCulture)",
-            "Write-Output \"$timestamp $id\""
+            "$version = [TimeZoneInfo]::ConvertTimeFromUtc($utc, $zone).ToString('yyyyMMddHHmmss', [Globalization.CultureInfo]::InvariantCulture)",
+            "Write-Output \"$version $id\""
         ],
         "regex": "(?<version>\\d{14}) (?<id>[A-Fa-f0-9]+)"
     },
