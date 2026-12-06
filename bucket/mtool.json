@@ -7,7 +7,7 @@
         "url": "https://trs.mtool.app/tosen.html"
     },
     "url": "https://apk.mtool.app/releases/MTool_4CF0D4B0.zip",
-    "hash": "f8c4d70db1c059ef6c85c1d861aa9fc670bcdeac458f11a5b8637e61a3849189",
+    "hash": "7982691e7ee0ab289e8d9cfffff74e78cc8285b8e61f7e845efbf6af24cc228c",
     "extract_dir": "MTool",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\Tool\\fakeLocalStorage.json\")) {",
