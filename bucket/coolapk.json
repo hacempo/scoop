@@ -1,10 +1,10 @@
 {
-    "version": "1.50.0",
+    "version": "1.51.0",
     "description": "Unofficial cross-platform Coolapk desktop client",
     "homepage": "https://github.com/coolapk-desktop/coolapk-desktop",
     "license": "MIT",
-    "url": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.50.0/coolapk-desktop_1.50.0_x64-portable.exe#/coolapk-desktop.exe",
-    "hash": "0b664cabae730f9aa56261aec3e92f28f399d52d735bf2ababd9fd2f62fbfb69",
+    "url": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.51.0/coolapk-desktop_1.51.0_x64-portable.exe#/coolapk-desktop.exe",
+    "hash": "26a312d3bbb4d7babfb53c44f154cd3ea535e3b2aeb46582ca62f975ad8cd6d8",
     "shortcuts": [
         [
             "coolapk-desktop.exe",
