@@ -1,12 +1,12 @@
 {
-    "version": "1.7.5",
+    "version": "1.8.0",
     "description": "A tool to find subtitles for movies and TV shows",
     "homepage": "https://github.com/daoran9/subtitle-finder",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/daoran9/subtitle-finder/releases/download/v1.7.5/SubtitleFinder.1.7.5.exe",
-            "hash": "5c3c0a6e57d036df9fc09c6f264bd88c48c1fae6d802cbee751d6d8a17884ba8"
+            "url": "https://github.com/daoran9/subtitle-finder/releases/download/v1.8.0/SubtitleFinder.1.8.0.exe",
+            "hash": "d6081554834ef39ab881d897366a45fb784084c718882986605cbe82e591b8b1"
         }
     },
     "pre_install": "Rename-Item \"$dir\\SubtitleFinder.$version.exe\" \"$dir\\SubtitleFinder.exe\"",
