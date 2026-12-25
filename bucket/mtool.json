@@ -1,13 +1,13 @@
 {
-    "version": "20261223234513",
+    "version": "20261224202218",
     "description": "Game translation and modification tool for players",
     "homepage": "https://mtool.app/",
     "license": {
         "identifier": "Proprietary",
         "url": "https://trs.mtool.app/tosen.html"
     },
-    "url": "https://apk.mtool.app/releases/MTool_EA1BE707.zip",
-    "hash": "e7bd63f8aa590928ae80495dc918cf039a7c27fed637c0725dbe0693d9edbef5",
+    "url": "https://apk.mtool.app/releases/MTool_1195175B.zip",
+    "hash": "d58b438c49d18cb4bac8355f2eec878b530710fbe3b3e669fff37eca88164af2",
     "extract_dir": "MTool",
     "pre_install": [
         "if (!(Test-Path \"$persist_dir\\Tool\\fakeLocalStorage.json\")) {",
