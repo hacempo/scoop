@@ -1,12 +1,12 @@
 {
-    "version": "2027.1.2-1109",
+    "version": "2027.1.2-1901",
     "description": "番茄小说下载器",
     "homepage": "https://github.com/POf-L/Fanqie-novel-Downloader",
     "license": "Unknown",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2027.1.2-1109-r991/FanqieNovelDownloader-tauri-windows-x64-portable.exe",
-            "hash": "02030d6f01f5ceaed9dc04926bee6d5b46fb7a0744f296a9597183c85441304b"
+            "url": "https://github.com/POf-L/Fanqie-novel-Downloader/releases/download/unsigned-v2027.1.2-1901-r995/FanqieNovelDownloader-tauri-windows-x64-portable.exe",
+            "hash": "d77873666974a2016fec0a36e1072396ea0b240adba300ff197b5e1c5d7c9ee3"
         }
     },
     "pre_install": "Rename-Item \"$dir\\FanqieNovelDownloader-tauri-windows-x64-portable.exe\" \"$dir\\FanqieNovelDownloader.exe\"",
